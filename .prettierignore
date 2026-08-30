@@ -1,0 +1,17 @@
+.next
+node_modules
+coverage
+next-env.d.ts
+
+# Official HW6 CSS Modules — kept byte-identical to upstream, not reformatted
+app/globals.css
+app/Home.module.css
+components/Header/Header.module.css
+components/Footer/Footer.module.css
+components/SearchBox/SearchBox.module.css
+components/Pagination/Pagination.module.css
+components/Modal/Modal.module.css
+components/NoteForm/NoteForm.module.css
+components/NoteList/NoteList.module.css
+app/notes/NotesPage.module.css
+app/notes/[id]/NoteDetails.module.css
